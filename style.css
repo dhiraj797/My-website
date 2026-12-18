@@ -755,6 +755,58 @@ a:hover {
   color: var(--text);
 }
 
+.modal-body .modal-role {
+  background: #f0fdf4;
+  border-left: 3px solid #16a34a;
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+
+.arch-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.arch-layer {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-alt);
+  padding: 10px 12px;
+}
+
+.arch-layer-name {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary-dark);
+  margin-bottom: 6px;
+}
+
+.arch-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.arch-item {
+  background: var(--bg);
+  border: 1px solid var(--primary-light);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: var(--text);
+  padding: 3px 8px;
+}
+
+.arch-arrow {
+  text-align: center;
+  color: var(--primary);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
 .modal-body .module-table {
   width: 100%;
   border-collapse: collapse;
