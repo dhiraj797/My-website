@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://loquacious-marshmallow-ad92bb.netlify.app/sitemap.xml
